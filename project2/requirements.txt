@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+chromadb
+pypdf
+python-multipart
+pydantic
+
+chromadb 
+langchain-chroma 
+langchain-openai 
+langchain-community 
+langchain-text-splitters 
+python-docx
+docx2txt
